@@ -2,7 +2,7 @@
 <h3 align="center">Builder across web, mobile &amp; on-chain — TypeScript · Rust · Solidity · Dart</h3>
 
 <p align="center">
-  <a href="https://github.com/maziofweb3?tab=repositories"><img src="https://img.shields.io/badge/Public%20repositories-41-181717?style=flat&logo=github&logoColor=white" alt="Public repositories" /></a>
+  <a href="https://github.com/maziofweb3?tab=repositories"><img src="https://img.shields.io/badge/Public%20repositories-42-181717?style=flat&logo=github&logoColor=white" alt="Public repositories" /></a>
   <a href="https://github.com/maziofweb3"><img src="https://img.shields.io/badge/Contributions-1955%20in%20the%20last%20year-2ea44f?style=flat&logo=github&logoColor=white" alt="Contributions" /></a>
   <a href="mailto:secondarymazi@gmail.com"><img src="https://img.shields.io/badge/Email-secondarymazi%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -11,34 +11,40 @@
 
 ## About me
 
-- 🔭 Currently building **duty-strike** — a real-world mobile AR tactical shooter monorepo with a real-time WebSocket gateway, Redis match sharding, anti-cheat pipeline, WebXR support, and a Capacitor mobile shell.
-- 📱 Contributing to **reticle** — a Precision Solana Mobile token security, wallet &amp; RWA inspection app with non-custodial MWA signing, NFC tap-to-share, and on-chain badge detection.
-- 🖥️ Contributing to **vexra** — an autonomous AI trading protocol and live streamer arena on Solana with pre-wallet simulation, dual auth, and a spectator HUD.
-- 🌱 Experienced across **TypeScript, JavaScript, Rust, Solidity, Dart/Flutter, C++, C#, Go, and Python**.
-- ⚡ Interested in **games & engines, Solana / MWA, x402 payments, and DeFi tooling**.
+- 🌱 Building across **TypeScript, JavaScript, Rust, Solidity, Dart/Flutter, C++, C#, Go, and Python**.
+- ⚡ Focused on **games & engines, Solana / Mobile Wallet Adapter, x402 payments, and on-chain tooling**.
+- 🔭 Exploring **mobile apps for Solana Seeker**, **Clarity smart contracts on Bitcoin**, and **AI agent payments**.
 - 📫 Reach me at **secondarymazi@gmail.com**
 
 ---
 
-## Featured work
+## Featured public work
 
 | Project | Stack | What it is |
 | --- | --- | --- |
-| [duty-strike](https://github.com/MO3-Labs/duty-strike) | TypeScript · Redis · Capacitor · WebXR | Real-world mobile AR tactical shooter monorepo — rooms, anti-cheat, payments & mobile shell |
-| [reticle](https://github.com/mazi-mazi/reticle) | TypeScript · Solana MWA · Android | Precision Solana Mobile token security, wallet & RWA inspection app with CoinGecko Analyst API proxy |
-| [vexra](https://github.com/mazi-mazi/vexra) | TypeScript · Solana · SaaS | Autonomous AI trading protocol and live streamer arena on Solana |
-| [seekerLens](https://github.com/Edgeagen/seekerLens) | TypeScript · Android · MWA | Native Android app for Solana Mobile Seeker paired with a CoinGecko Analyst backend proxy |
+| [seekerLens](https://github.com/Edgeagen/seekerLens) | TypeScript · Android · MWA | Native Android app for Solana Mobile Seeker, with a CoinGecko Analyst backend proxy and static QR test-board landing page |
+| [agentpay_backend](https://github.com/maziofweb3/agentpay_backend) | TypeScript · Express.js | Express.js API gateway for AgentPay AI — Claude AI gated by on-chain USDT payments on BotChain |
+| [bns-achievement-nft](https://github.com/maziofweb3/bns-achievement-nft) | Clarity | Achievement NFT smart contract written in Clarity |
+| [btc-milestone-crowdfund](https://github.com/maziofweb3/btc-milestone-crowdfund) | Clarity | Milestone-based crowdfunding smart contract written in Clarity |
+| [agentpay](https://github.com/maziofweb3/agentpay) | TypeScript | TypeScript companion project for AgentPay |
+| [wurk-x402-agent-jobs](https://github.com/maziofweb3/wurk-x402-agent-jobs) | JavaScript | x402 agent jobs project |
 
-### Public projects
+### More public projects
 
-- **[result](https://github.com/maziofweb3/result)** — basic result computation
+- **[result](https://github.com/maziofweb3/result)** — used for basic result computation
 - **[kolor](https://github.com/maziofweb3/kolor)** — type ur code or turn them into bits
 - **[DOM-Manipulation](https://github.com/maziofweb3/DOM-Manipulation)** — simulate hacker typing in browser
-- **[solcast](https://github.com/maziofweb3/solcast)** — cyber-lore roguelike where an AI agent infiltrates an encrypted decentralized archive on Solana
-- **[smartchange](https://github.com/maziofweb3/smartchange)** — P2P crypto exchange app
-- **[BOF](https://github.com/maziofweb3/BOF)** — multi-token x402 payment facilitator for BotChain EVM
-- **[agentpay_backend](https://github.com/maziofweb3/agentpay_backend)** — API gateway gated by on-chain USDT payments
-- **[Celorean](https://github.com/maziofweb3/Celorean)** — personalised learning with blockchain and AI (MVP)
+- **[str](https://github.com/maziofweb3/str)** — a hacker is typing
+- **[star](https://github.com/maziofweb3/star)** — check 'commit'
+- **[Canvas](https://github.com/maziofweb3/Canvas)** — works of js canvas
+- **[musicals](https://github.com/maziofweb3/musicals)** — web based music player
+- **[lionSavings](https://github.com/maziofweb3/lionSavings)** — Invest In You
+- **[lalogger](https://github.com/maziofweb3/lalogger)** — colorful url path logger
+- **[wcr](https://github.com/maziofweb3/wcr)** — enter WhatsApp DMs directly
+- **[replacer](https://github.com/maziofweb3/replacer)** — node replacer text replacement
+- **[ascii-art-ts](https://github.com/maziofweb3/ascii-art-ts)** — ASCII art in TypeScript
+- **[alpha-vault](https://github.com/maziofweb3/alpha-vault)** · **[geodrop](https://github.com/maziofweb3/geodrop)** · **[minthCanvas](https://github.com/maziofweb3/minthCanvas)** · **[Confetti-Cuisine](https://github.com/maziofweb3/Confetti-Cuisine)** · **[QuizPro](https://github.com/maziofweb3/QuizPro)** · **[portfolio_01](https://github.com/maziofweb3/portfolio_01)**
+- **Smart contracts & web3:** [nft](https://github.com/maziofweb3/nft) · [Upgradeable_Smart_Contract](https://github.com/maziofweb3/Upgradeable_Smart_Contract) · [celo-demo](https://github.com/maziofweb3/celo-demo) · [based-bootcamp](https://github.com/maziofweb3/based-bootcamp) · [Lisk-BootCamp-Task1](https://github.com/maziofweb3/Lisk-BootCamp-Task1) · [ShuttleLions](https://github.com/maziofweb3/ShuttleLions)
 
 ---
 
