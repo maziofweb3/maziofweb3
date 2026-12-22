@@ -2,7 +2,7 @@
 <h3 align="center">Builder across web, mobile &amp; on-chain — TypeScript · Rust · Solidity · Dart</h3>
 
 <p align="center">
-  <a href="https://github.com/maziofweb3?tab=repositories"><img src="https://img.shields.io/badge/Repositories-193-181717?style=flat&logo=github&logoColor=white" alt="Repositories" /></a>
+  <a href="https://github.com/maziofweb3?tab=repositories"><img src="https://img.shields.io/badge/Public%20repositories-41-181717?style=flat&logo=github&logoColor=white" alt="Public repositories" /></a>
   <a href="https://github.com/maziofweb3"><img src="https://img.shields.io/badge/Contributions-1955%20in%20the%20last%20year-2ea44f?style=flat&logo=github&logoColor=white" alt="Contributions" /></a>
   <a href="mailto:secondarymazi@gmail.com"><img src="https://img.shields.io/badge/Email-secondarymazi%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -11,9 +11,9 @@
 
 ## About me
 
-- 🔭 Currently building **duty-strike** — a location-based tactical game monorepo with a real-time WebSocket gateway, Redis match sharding, anti-cheat pipeline, WebXR support, and a Capacitor mobile shell.
-- 📱 Contributing to **reticle** — a Solana Seeker / Mobile Wallet Adapter app with non-custodial signing, NFC tap-to-share, and on-chain badge detection.
-- 🖥️ Contributing to **vexra** — a desktop SaaS terminal with pre-wallet simulation, dual auth, and a spectator HUD.
+- 🔭 Currently building **duty-strike** — a real-world mobile AR tactical shooter monorepo with a real-time WebSocket gateway, Redis match sharding, anti-cheat pipeline, WebXR support, and a Capacitor mobile shell.
+- 📱 Contributing to **reticle** — a Precision Solana Mobile token security, wallet &amp; RWA inspection app with non-custodial MWA signing, NFC tap-to-share, and on-chain badge detection.
+- 🖥️ Contributing to **vexra** — an autonomous AI trading protocol and live streamer arena on Solana with pre-wallet simulation, dual auth, and a spectator HUD.
 - 🌱 Experienced across **TypeScript, JavaScript, Rust, Solidity, Dart/Flutter, C++, C#, Go, and Python**.
 - ⚡ Interested in **games & engines, Solana / MWA, x402 payments, and DeFi tooling**.
 - 📫 Reach me at **secondarymazi@gmail.com**
@@ -24,10 +24,10 @@
 
 | Project | Stack | What it is |
 | --- | --- | --- |
-| [duty-strike](https://github.com/MO3-Labs/duty-strike) | TypeScript · Redis · Capacitor · WebXR | Location-based tactical game — rooms, anti-cheat, payments & mobile shell |
-| [reticle](https://github.com/mazi-mazi/reticle) | TypeScript · Solana MWA · Android | Non-custodial Seeker/MWA app with NFC sharing and on-chain badges |
-| [vexra](https://github.com/mazi-mazi/vexra) | TypeScript · SaaS | Desktop terminal with pre-wallet simulation, dual auth and spectator HUD |
-| [seekerLens](https://github.com/Edgeagen/seekerLens) | TypeScript · Android · MWA | Mobile wallet flow and shared design system for Solana Seeker |
+| [duty-strike](https://github.com/MO3-Labs/duty-strike) | TypeScript · Redis · Capacitor · WebXR | Real-world mobile AR tactical shooter monorepo — rooms, anti-cheat, payments & mobile shell |
+| [reticle](https://github.com/mazi-mazi/reticle) | TypeScript · Solana MWA · Android | Precision Solana Mobile token security, wallet & RWA inspection app with CoinGecko Analyst API proxy |
+| [vexra](https://github.com/mazi-mazi/vexra) | TypeScript · Solana · SaaS | Autonomous AI trading protocol and live streamer arena on Solana |
+| [seekerLens](https://github.com/Edgeagen/seekerLens) | TypeScript · Android · MWA | Native Android app for Solana Mobile Seeker paired with a CoinGecko Analyst backend proxy |
 
 ### Public projects
 
@@ -63,7 +63,7 @@
 ## GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=maziofweb3&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=maziofweb3&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maziofweb3&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 </p>
 
